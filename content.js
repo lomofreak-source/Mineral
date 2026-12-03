@@ -1,17 +1,16 @@
-/* EDITA AQUÍ los textos, minerales, pasos y filas de la tabla.
-   Para cambiar imágenes, reemplaza el archivo en /assets y actualiza la ruta de heroImage. */
+/* EDITA AQUÍ el contenido de la web. Las rutas de imágenes están dentro de /assets. */
 window.SITE_CONTENT = {
   brand: "Venezuela mineral",
   heroIntro: "Conoce el oro, el hierro, la bauxita, el coltán y otros recursos: su transformación, sus usos comerciales y el contexto de la minería venezolana.",
   heroImage: "assets/minerales-hero.jpg",
   source: "USGS · The Mineral Industry of Venezuela, 2024",
   minerals: [
-    {symbol:"Au",name:"Oro",type:"Metal precioso",description:"Se recupera de mineral y se refina. Se utiliza en joyería, contactos electrónicos y productos de inversión.",source:"Producción reportada por USGS para 2024; incluye minería de pequeña escala."},
-    {symbol:"Fe",name:"Hierro",type:"Base de la siderurgia",description:"Del mineral se obtienen pellets, hierro de reducción directa y acero para construcción, maquinaria e infraestructura.",source:"Cadena industrial vinculada a los yacimientos de Guayana. Producción reportada en 2024."},
-    {symbol:"Al",name:"Bauxita y aluminio",type:"Una cadena de transformación",description:"La bauxita se refina para obtener alúmina; de ella se produce aluminio, usado en perfiles, envases, cables y transporte.",source:"Bauxita en Los Pijiguaos y tradición industrial en Guayana. El aluminio es un metal derivado."},
-    {symbol:"Ta / Nb",name:"Coltán",type:"Columbita y tantalita",description:"Nombre comercial de una mezcla de minerales de tantalio y niobio. Sus metales se emplean en capacitores y aleaciones.",source:"El capítulo USGS 2024 no cuantifica su producción venezolana; esta ficha requiere cautela."},
-    {symbol:"SnO₂",name:"Casiterita",type:"Principal mena del estaño",description:"Se concentra y funde para obtener estaño. Se emplea en soldaduras, recubrimientos de hojalata y otras aleaciones.",source:"Sin cifra de producción nacional en USGS 2024. No se presume una industria activa."},
-    {symbol:"Rh",name:"Rodio",type:"Metal del grupo del platino",description:"Se utiliza principalmente en catalizadores y también en recubrimientos y aleaciones especializadas.",source:"No se confirma aquí producción comercial venezolana. Su uso mundial no prueba extracción local."}
+    {symbol:"Au",name:"Oro",type:"Metal precioso",image:"assets/oro.jpg",description:"Se recupera de mineral y se refina. Se utiliza en joyería, contactos electrónicos y productos de inversión.",source:"Producción reportada por USGS para 2024; incluye minería de pequeña escala."},
+    {symbol:"Fe",name:"Hierro",type:"Base de la siderurgia",image:"assets/hierro.jpg",description:"Del mineral se obtienen pellets, hierro de reducción directa y acero para construcción, maquinaria e infraestructura.",source:"Cadena industrial vinculada a los yacimientos de Guayana. Producción reportada en 2024."},
+    {symbol:"Al",name:"Bauxita y aluminio",type:"Una cadena de transformación",image:"assets/bauxita.jpg",description:"La bauxita se refina para obtener alúmina; de ella se produce aluminio, usado en perfiles, envases, cables y transporte.",source:"Bauxita en Los Pijiguaos y tradición industrial en Guayana. El aluminio es un metal derivado."},
+    {symbol:"Ta / Nb",name:"Coltán",type:"Columbita y tantalita",image:"assets/cobre.jpg",description:"Nombre comercial de una mezcla de minerales de tantalio y niobio. Sus metales se emplean en capacitores y aleaciones.",source:"El capítulo USGS 2024 no cuantifica su producción venezolana; esta ficha requiere cautela."},
+    {symbol:"SnO₂",name:"Casiterita",type:"Principal mena del estaño",image:"assets/cuarzo.jpg",description:"Se concentra y funde para obtener estaño. Se emplea en soldaduras, recubrimientos de hojalata y otras aleaciones.",source:"Sin cifra de producción nacional en USGS 2024. No se presume una industria activa."},
+    {symbol:"Rh",name:"Rodio",type:"Metal del grupo del platino",image:"assets/hierro.jpg",description:"Se utiliza principalmente en catalizadores y también en recubrimientos y aleaciones especializadas.",source:"No se confirma aquí producción comercial venezolana. Su uso mundial no prueba extracción local."}
   ],
   steps:[
     {title:"Mineral → concentrado",description:"La preparación y concentración separan el material de interés. El proceso depende de la mena."},
